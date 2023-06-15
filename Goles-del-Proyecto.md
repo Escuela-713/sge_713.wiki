@@ -9,4 +9,4 @@
 Frontend + Backend
 * Revisar que los datos correspondan con las pantallas.
 
-**Fecha de la Review (presentación):** Jueves, 29 de Junio 2023
+## Fecha de la Review (presentación):** Jueves, 29 de Junio 2023
