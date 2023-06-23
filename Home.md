@@ -4,7 +4,7 @@
 * Pozo Benjamín  benjjapozo
 * Vazquez Julian ElJotaV23 (Scrum Master)
 * Barria Nahuel NahuelBarria
-* Valenzuela Imanol
+* Valenzuela Imanol Imaxx77
 
 ## E2 - Gestión de Datos Personales
 * Brunt Richard RichardBrunt
@@ -18,7 +18,7 @@
 * Santiago Sepulveda Santiagosepu
 * Aluhé García AluheGarcia
 * Eluney Lacoma Eluneylacoma
-* Elsezar Lucia (Scrum Master)
+* Elsezar Lucia LuciaElsezar (Scrum Master)
 * Avanzatti Maximo
 
 ## E4 - Gestión de Usuarios
@@ -33,4 +33,4 @@
 * Romero Camila CamiRomero4
 * Vargas Aldana aldu29
 * Fantino Celina fantinito
-* Guala Lucia
+* Guala Lucia LuuGuala
