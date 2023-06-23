@@ -3,7 +3,7 @@
 ## E1 - Gestión de Datos Académicos
 * Pozo Benjamín  benjjapozo
 * Vazquez Julian ElJotaV23 (Scrum Master)
-* Barria Nahuel
+* Barria Nahuel NahuelBarria
 * Valenzuela Imanol
 
 ## E2 - Gestión de Datos Personales
