@@ -12,6 +12,7 @@
 * Reyes Camila Cammii21
 * Martínez Mitre Cristian Ignacio Jinuzuki 
 * Mociulsky Gonzalez Inti intigonesc (Scrum Master)
+* Kalksma Johannes Johann123323
 
 ## E3 - Gestión de Asistencias
 * Millaldeo Saez Renata renamilla
