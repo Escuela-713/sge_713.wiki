@@ -14,7 +14,7 @@ Frontend + Backend
 # Sprint 1
 
 ## Frontend
-* Prototipos: Angular + Componentes + Routing
+* Angular + Componentes + Routing
 
 ## Backend
 * Base de Datos: Revisar modelo lógico y físico actual, agregar atributos/tablas, modificar tipos de datos según se necesite. 
@@ -25,7 +25,7 @@ Frontend + Backend
 # Sprint 2
 
 ## Frontend - Applicación Dinámica
-* Prototipos: Json + servicios + data binding (interpolación) + directivas + formularios reactivos y validaciones (debe permitir la navegación).
+* Json + servicios + data binding (interpolación) + directivas + formularios reactivos y validaciones (debe permitir la navegación).
 
 Frontend + Backend
 * Revisar que los datos en base de datos se correspondan con las pantallas.
