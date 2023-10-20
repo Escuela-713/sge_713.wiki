@@ -25,7 +25,7 @@ Frontend + Backend
 # Sprint 2
 
 ## Frontend - Applicación Dinámica
-* Json + servicios + data binding (interpolación) + directivas + formularios reactivos y validaciones (debe permitir la navegación).
+* Json + servicios + data binding (interpolación) + directivas + formularios reactivos (nuevo o crear) y validaciones (debe permitir la navegación).
 Nota: se requiere como mínimo un formulario reactivo con su respectivas validaciones.
 
 Frontend + Backend
