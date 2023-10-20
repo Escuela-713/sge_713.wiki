@@ -26,6 +26,7 @@ Frontend + Backend
 
 ## Frontend - Applicación Dinámica
 * Json + servicios + data binding (interpolación) + directivas + formularios reactivos y validaciones (debe permitir la navegación).
+Nota: se requiere como mínimo un formulario reactivo con su respectivas validaciones.
 
 Frontend + Backend
 * Revisar que los datos en base de datos se correspondan con las pantallas.
