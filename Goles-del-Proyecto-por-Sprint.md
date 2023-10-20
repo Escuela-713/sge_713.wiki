@@ -10,3 +10,23 @@ Frontend + Backend
 * Revisar que los datos correspondan con las pantallas.
 
 ## Fecha de la Review (presentación): Jueves, 29 de Junio 2023
+
+# Sprint 1
+
+## Frontend
+* Prototipos: Angular + Componentes + Routing
+
+## Backend
+* Base de Datos: Revisar modelo lógico y físico actual, agregar atributos/tablas, modificar tipos de datos según se necesite. 
+
+Frontend + Backend
+* Revisar que los datos correspondan con las pantallas.
+
+# Sprint 2
+
+## Frontend - Applicación Dinámica
+* Prototipos: Json + servicios + data binding (interpolación) + directivas + formularios reactivos y validaciones.
+
+Frontend + Backend
+* Revisar que los datos en base de datos se correspondan con las pantallas.
+## Fecha de la Review (presentación): Viernes 10 de Noviembre.
