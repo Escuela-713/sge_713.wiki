@@ -30,4 +30,4 @@ Nota: se requiere como mínimo un formulario reactivo con su respectivas validac
 
 Frontend + Backend
 * Revisar que los datos en base de datos se correspondan con las pantallas.
-## Fecha de la Review (presentación): Viernes 10 de Noviembre.
+## Fecha de la Review (presentación): Viernes 17 de Noviembre.
