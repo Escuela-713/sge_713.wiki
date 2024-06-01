@@ -6,7 +6,7 @@
 ## E2 - Gestión de Datos Personales
 
 
-## E4 - Gestión de Usuarios, Carreras, Planes y Materias
+## E3 - Gestión de Usuarios, Carreras, Planes y Materias
 
 
-## E5 - Gestión de Carreras, Planes y Materias
+
