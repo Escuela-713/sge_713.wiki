@@ -17,5 +17,5 @@
 ## Esquema de Ramas (Branching)
 * Git. Crear una rama personal y trabajar en la misma. Al finalizar el trabajo, fusionar (merge) a la rama de equipo: gestion-datos-academicos, gestion-datos-personales o gestion-usuario.
 
-## Fecha en entrega: Viernes 30/06/2024. 
-## Fecha de review: Viernes 11/07/2024.
+## Fecha en entrega: 30/06/2024. 
+## Fecha de review: 11/07/2024.
