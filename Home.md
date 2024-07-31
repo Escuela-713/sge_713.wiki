@@ -7,7 +7,7 @@
 
 
 ## E3 - Gestión de Usuarios, Carreras, Planes y Materias
-*  Luciano bustos(Scrum Master)
+*  Luciano Bustos(Scrum Master)
 *  Alan Muñoz
 *  Ezequiel Daher
 *  Filipo Simeoni
