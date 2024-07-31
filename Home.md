@@ -7,11 +7,13 @@
 
 
 ## E3 - Gestión de Usuarios, Carreras, Planes y Materias
-> Luciano bustos(Scrum Master)
-> Alan Muñoz
-> Ezequiel Daher
-> Filipo Simeoni
-> Ain Melivilo
+*  Luciano bustos(Scrum Master)
+*  Alan Muñoz
+*  Ezequiel Daher
+*  Filipo Simeoni
+*  Ain Melivilo
+
+
 
 
 
