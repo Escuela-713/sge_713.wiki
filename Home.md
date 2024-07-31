@@ -4,7 +4,12 @@
 
 
 ## E2 - Gestión de Datos Personales
-
+* Manuel Kadomoto (Scrum Master)
+* Ezequiel Curto
+* Gianlucca Quinteros
+* Leonel Gonzalez
+* Santiago Bertero
+* Santiago Rebequi
 
 ## E3 - Gestión de Usuarios, Carreras, Planes y Materias
 *  Luciano Bustos(Scrum Master)
