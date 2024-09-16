@@ -3,11 +3,14 @@
 ## Frontend
 * Completar Mejoras
 * Agregar Formularios Reactivos con sus respectivas Validaciones
-* No harcoding en el componente.
-
+* No harcoding en el componente. Crear Servicios que consuman un json.
 
 ## Backend
+* Evaluar Base de Datos y adaptarla a las necesidades de cada funcionalidad.
+* Al menos 3 apis (rutas) para obtener información  de la base de datos. (se puede evaluar con postman)
 
+## Opcional
+* Conexión Frontend y Backend
 
 # Sprint 1
 
