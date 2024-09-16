@@ -12,6 +12,8 @@
 ## Opcional
 * Conexión Frontend y Backend
 
+## Fecha de Entrega. Mediados de Octubre.
+
 # Sprint 1
 
 ## Frontend
