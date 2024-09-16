@@ -1,3 +1,14 @@
+# Sprint 2
+
+## Frontend
+* Completar Mejoras
+* Agregar Formularios Reactivos con sus respectivas Validaciones
+* No harcoding en el componente.
+
+
+## Backend
+
+
 # Sprint 1
 
 ## Frontend
