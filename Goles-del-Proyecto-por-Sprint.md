@@ -4,6 +4,7 @@
 * Completar Mejoras
 * Agregar Formularios Reactivos con sus respectivas Validaciones
 * No harcoding en el componente. Crear Servicios que consuman un json.
+* Todas las vistas deben ser iguales en términos de estética
 
 ## Backend
 * Evaluar Base de Datos y adaptarla a las necesidades de cada funcionalidad.
